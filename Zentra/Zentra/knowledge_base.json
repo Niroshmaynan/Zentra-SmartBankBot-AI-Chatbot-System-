@@ -1,0 +1,42 @@
+[
+  {
+    "question": "what is a savings account",
+    "answer": "A savings account lets you save money and earn interest. You can deposit or withdraw anytime."
+  },
+  {
+    "question": "how to apply for a loan",
+    "answer": "To apply for a loan, visit your nearest branch or apply online through our banking portal."
+  },
+  {
+    "question": "what is a fixed deposit",
+    "answer": "A fixed deposit lets you invest money for a fixed time and earn higher interest."
+  },
+  {
+    "question": "how can I open a bank account",
+    "answer": "You can open a bank account by visiting a branch with your NIC and a utility bill."
+  },
+  {
+    "question": "what is internet banking",
+    "answer": "Internet banking allows you to access your account and make transactions online."
+  },
+  {
+    "question": "do you offer mobile banking",
+    "answer": "Yes, our mobile banking app is available on Android and iOS."
+  },
+  {
+    "question": "what are the working hours",
+    "answer": "Our branches are open Monday to Friday, 9 AM to 3 PM."
+  },
+  {
+    "question": "how to check account balance",
+    "answer": "You can check your balance via ATM, internet banking, or our mobile app."
+  },
+  {
+    "question": "how can I reset my online banking password",
+    "answer": "Click 'Forgot Password' on the login page and follow the steps, or visit your nearest branch."
+  },
+  {
+    "question": "how do I transfer money to another bank",
+    "answer": "You can transfer money via CEFT or SLIPS using online or mobile banking."
+  }
+]

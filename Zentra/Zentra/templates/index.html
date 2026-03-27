@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zentra - SmartBankBot</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="chat-container">
+    <!-- Left Panel -->
+    <div class="left-panel">
+      <img src="/static/chatbotimg.webp" alt="Bot Image" class="bot-image">
+      <h1>Zentra</h1>
+      <p>Your SmartBankBot Assistant 🤖</p>
+    </div>
+
+    <!-- Right Panel -->
+    <div class="chat-box">
+      <div class="chat-header">
+        <h2>Zentra - SmartBankBot</h2>
+      </div>
+
+      <div class="chat-content" id="chatContent">
+        <!-- Messages will be dynamically appended here -->
+        <div class="message bot">Welcome! I'm Zentra, your SmartBankBot. How can I assist you today?</div>
+      </div>
+
+      <div class="chat-input">
+        <input type="text" id="userInput" placeholder="Type your message here..." autocomplete="off">
+        <button onclick="sendMessage()">Send</button>
+        <button onclick="refreshChat()">Refresh</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
